@@ -56,7 +56,8 @@ The table below compares validation results. Precision, recall, and F1 refer to 
 | Decision tree | 0.9837 | 0.9852 | 0.9850 | 0.9851 | 0.9919 | 0.9671 |
 
 I chose the decision tree because it performed better on every validation metric. On the local test set, it reached 98.36% accuracy, a ROC AUC of 0.9917, and an MCC of 0.9669. It correctly identified 98.46% of poisonous mushrooms.
-<img width="502" height="470" alt="image" src="https://github.com/user-attachments/assets/d41c3cad-49d3-4b71-83a8-29b7804fef99" />
+![Decision tree confusion matrix](images/Confusion_matrix.png)
+
 The tree correctly classified most mushrooms, but it still labeled 5,244 poisonous mushrooms as edible.
 
 The final model received a public Kaggle MCC of 0.94786 and a private MCC of 0.94840. These scores were lower than the local test MCC. The Kaggle model was retrained on all labeled data, so these results also come from a different fitted model.
