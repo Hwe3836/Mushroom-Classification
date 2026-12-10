@@ -1,11 +1,11 @@
 # Mushroom Classification
 Harrison Eilers — DATA 3402
 
-Comparing logistic regression and a decision tree to predict whether mushrooms are edible or poisonous.
+This project compares logistic regression and a decision tree for edible-versus-poisonous mushroom classification using the [Kaggle mushroom challenge](https://www.kaggle.com/competitions/playground-series-s4e8).
 
 ## Overview
 
-This project uses data from Kaggle’s Binary Prediction of Poisonous Mushrooms competition. The goal is to predict whether a mushroom is edible or poisonous using characteristics such as cap shape, gill color, and stem measurements. I explored the data, handled missing values and rare categories, and compared logistic regression with a decision tree. I chose the decision tree based on its validation results. It reached 98.36% accuracy and an MCC of 0.9669 on my local test set. After training a separate copy on all the labeled data, I submitted its predictions to Kaggle and received a public MCC of 0.94786 and a private MCC of 0.94840. The top leaderboard score on kaggle was 0.98537. My private score was 0.03697 below the top leaderboard MCC, which shows I still had strong results but it leaves room for improvement.
+The decision tree reached 98.36% accuracy and an MCC of 0.9669 on my local test set. This project uses data from Kaggle’s Binary Prediction of Poisonous Mushrooms competition. The goal is to predict whether a mushroom is edible or poisonous using characteristics such as cap shape, gill color, and stem measurements. I explored the data, handled missing values and rare categories, and compared logistic regression with a decision tree. I chose the decision tree based on its validation results. After training a separate copy on all the labeled data, I submitted its predictions to Kaggle and received a public MCC of 0.94786 and a private MCC of 0.94840. The top leaderboard score on kaggle was 0.98537. My private score was 0.03697 below the top leaderboard MCC, which shows I still had strong results but leaves room for improvement.
 
 ## Summary of Work Done
 
@@ -28,7 +28,14 @@ I compared cap diameter, stem height, and stem width using a pair plot of 5,000 
 
 Categorical comparisons showed other useful differences. Cap-shape category b appeared in 14.44% of poisonous mushrooms but only 5.12% of edible mushrooms. Gill-color category w was more common among edible mushrooms, while category n was more common among poisonous mushrooms.
 
-The before-and-after scaling plots showed that standardization changed the numerical scales without changing the overall distribution shapes.
+| Feature | Category | % of edible mushrooms | % of poisonous mushrooms |
+| --- | --- | ---: | ---: |
+| Cap shape | b | 5.12% | 14.44% |
+| Gill color | w | 37.72% | 23.40% |
+| Gill color | n | 10.98% | 22.78% |
+
+These percentages show how common each category was within each class.
+
 
 ### Problem Formulation
 
