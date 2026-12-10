@@ -24,7 +24,7 @@ Some categories contained unusual entries, and several columns had many missing 
 #### Data Visualization
 
 I compared cap diameter, stem height, and stem width using a pair plot of 5,000 randomly selected mushrooms. The edible and poisonous mushrooms overlapped considerably, so these measurements did not clearly separate the classes on their own.
-<img width="1089" height="985" alt="image" src="https://github.com/user-attachments/assets/89e15aef-6788-43ab-a47b-364b57261b35" />
+![Pair plot comparing mushroom measurements](images/Pair_plot.png)
 
 Categorical comparisons showed other useful differences. Cap-shape category b appeared in 14.44% of poisonous mushrooms but only 5.12% of edible mushrooms. Gill-color category w was more common among edible mushrooms, while category n was more common among poisonous mushrooms.
 
